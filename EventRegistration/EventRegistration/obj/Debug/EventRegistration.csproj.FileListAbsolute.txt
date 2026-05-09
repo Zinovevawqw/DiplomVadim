@@ -1,0 +1,66 @@
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\bin\Debug\EventRegistration.exe.config
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\bin\Debug\EventRegistration.exe
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\bin\Debug\EventRegistration.pdb
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.AssemblyReference.cache
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\MainWindow.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MainPage.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\App.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration_MarkupCompile.cache
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration_MarkupCompile.lref
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\MainWindow.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MainPage.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.g.resources
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.Properties.Resources.resources
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.GenerateResource.cache
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.CoreCompileInputs.cache
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.exe
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.pdb
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AuthorizationPage.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\App.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AuthorizationPage.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\EventsPage.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\EventsPage.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MyRequestsPage.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MyRequestsPage.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AddEditEventDialog.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AdminEventsPage.baml
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AddEditEventDialog.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AdminEventsPage.g.cs
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\bin\Debug\EventReg.mdf
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\bin\Debug\EventReg_log.ldf
+C:\Users\l\Desktop\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration_Content.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\bin\Debug\EventReg.mdf
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\bin\Debug\EventReg_log.ldf
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\bin\Debug\EventRegistration.exe.config
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\bin\Debug\EventRegistration.exe
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\bin\Debug\EventRegistration.pdb
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.AssemblyReference.cache
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AddEditEventDialog.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AdminEventsPage.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AuthorizationPage.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\EventsPage.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MainPage.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MyRequestsPage.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\App.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\MainWindow.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AddEditEventDialog.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AdminEventsPage.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\AuthorizationPage.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\EventsPage.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MainPage.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\Pages\MyRequestsPage.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\App.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration_Content.g.cs
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration_MarkupCompile.cache
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration_MarkupCompile.lref
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\MainWindow.baml
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.g.resources
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.Properties.Resources.resources
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.GenerateResource.cache
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.CoreCompileInputs.cache
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.exe
+F:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.pdb
+D:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.csproj.AssemblyReference.cache
+D:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.exe.config
+D:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.exe
+D:\ПП 4 курс\ПП ДИплом Вадим\Reg\EventRegistration\EventRegistration\obj\Debug\EventRegistration.pdb

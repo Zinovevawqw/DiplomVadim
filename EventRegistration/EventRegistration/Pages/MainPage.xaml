@@ -1,0 +1,138 @@
+﻿<Page x:Class="EventRegistration.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#f5f6fa">
+
+    <Grid Width="1060">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Верхняя панель с приветствием -->
+        <Border Grid.Row="0" Background="White" Padding="30,20" BorderBrush="#dcdde1" BorderThickness="0,0,0,1">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock x:Name="TxtWelcome"
+                               Text="Добрый день!"
+                               FontSize="24"
+                               FontWeight="Bold"
+                               Foreground="#2c3e50"/>
+                    <TextBlock x:Name="TxtRole"
+                               Text="Роль: ..."
+                               FontSize="14"
+                               Foreground="#7f8c8d"
+                               Margin="0,5,0,0"/>
+                </StackPanel>
+
+                <Button Grid.Column="1"
+                        Content="🚪 Выйти"
+                        Style="{StaticResource ModernButton}"
+                        Background="#e74c3c"
+                        Width="120"
+                        Height="40"
+                        Click="BtnLogout_Click"/>
+            </Grid>
+        </Border>
+
+        <!-- Основное меню -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="0,0,10,10">
+            <StackPanel Margin="30" Orientation="Vertical">
+
+                <!-- Заголовок раздела -->
+                <TextBlock Text="📌 Основное меню"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           Foreground="#2c3e50"
+                           Margin="0,0,0,20"/>
+
+                <!-- Кнопки меню - видны всем -->
+                <Border Background="White" CornerRadius="8" Padding="20" Margin="0,0,0,15" Effect="{StaticResource CardShadow}">
+                    <StackPanel>
+                        <TextBlock Text="Мероприятия" FontSize="16" FontWeight="Bold" Margin="0,0,0,15" Foreground="#2c3e50"/>
+
+                        <Button Content="📅 Просмотр мероприятий"
+                                Style="{StaticResource ModernButton}"
+                                Height="50"
+                                Margin="0,5"
+                                Click="BtnEvents_Click"/>
+
+                        <Button Content="📝 Мои заявки"
+                                Style="{StaticResource ModernButton}"
+                                Height="50"
+                                Margin="0,5"
+                                Click="BtnRequests_Click"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Админ-панель - только для админа -->
+                <Border x:Name="AdminPanel"
+                        Background="White" 
+                        CornerRadius="8" 
+                        Padding="20" 
+                        Margin="0,0,0,15" 
+                        Effect="{StaticResource CardShadow}"
+                        Visibility="Collapsed">
+                    <StackPanel>
+                        <TextBlock Text="⚙️ Администрирование" 
+                                   FontSize="16" 
+                                   FontWeight="Bold" 
+                                   Margin="0,0,0,15" 
+                                   Foreground="#2c3e50"/>
+
+                        <Button Content="➕ Добавить мероприятие"
+                                Style="{StaticResource ModernButton}"
+                                Height="50"
+                                Margin="0,5"
+                                Background="#9b59b6"
+                                Click="BtnAddEvent_Click"/>
+
+                        <Button Content="📊 Все заявки сотрудников"
+                                Style="{StaticResource ModernButton}"
+                                Height="50"
+                                Margin="0,5"
+                                Background="#9b59b6"
+                                Click="BtnAllRequests_Click"/>
+
+                        <Button Content="👥 Управление пользователями"
+                                Style="{StaticResource ModernButton}"
+                                Height="50"
+                                Margin="0,5"
+                                Background="#9b59b6"
+                                Click="BtnUsers_Click"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Панель менеджера - для менеджеров и админов -->
+                <Border x:Name="ManagerPanel"
+                        Background="White" 
+                        CornerRadius="8" 
+                        Padding="20" 
+                        Margin="0,0,0,15" 
+                        Effect="{StaticResource CardShadow}"
+                        Visibility="Collapsed">
+                    <StackPanel>
+                        <TextBlock Text="👔 Панель руководителя" 
+                                   FontSize="16" 
+                                   FontWeight="Bold" 
+                                   Margin="0,0,0,15" 
+                                   Foreground="#2c3e50"/>
+
+                        <Button Content="✅ Одобрение заявок"
+                                Style="{StaticResource ModernButton}"
+                                Height="50"
+                                Margin="0,5"
+                                Background="#f39c12"
+                                Click="BtnApproveRequests_Click"/>
+                    </StackPanel>
+                </Border>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
